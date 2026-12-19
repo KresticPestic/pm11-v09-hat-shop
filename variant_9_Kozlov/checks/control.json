@@ -1,0 +1,16 @@
+{
+  "variant": "09",
+  "database": "pm11_v09",
+  "subject": "Магазин головных уборов",
+  "counts": {
+    "products": 5,
+    "sizes": 2,
+    "stock_items": 10,
+    "customers": 2,
+    "orders": 1,
+    "order_lines": 1
+  },
+  "total_stock_available": 19,
+  "historical_order_total": 109.00,
+  "status": "MATCHED_WITH_CONTEXT"
+}
